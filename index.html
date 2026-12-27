@@ -3,37 +3,40 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Juan David Tulande Gutiérrez — Data Analyst Portfolio</title>
-  <meta name="description" content="Data Analyst specializing in SQL, Python, Power BI, ETL automation, large-scale data reconciliation, Machine Learning, and Big Data." />
+  <title>Juan David Tulande Gutiérrez — Data Analyst</title>
+  <meta name="description" content="Data Analyst specializing in SQL, Python, Power BI, ETL automation, large-scale reconciliation, Machine Learning, and Big Data." />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;500;600&display=swap" rel="stylesheet" />
+  <link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet" />
   <link rel="stylesheet" href="styles.css" />
 </head>
 <body>
-  <div class="bg-grid" aria-hidden="true"></div>
-  <div class="glow glow-1" aria-hidden="true"></div>
-  <div class="glow glow-2" aria-hidden="true"></div>
+  <div class="scroll-progress" id="scrollProgress" aria-hidden="true"></div>
 
-  <!-- Navigation -->
+  <!-- Header -->
   <header class="site-header" id="top">
     <nav class="nav container" aria-label="Primary navigation">
-      <a class="brand" href="#top">
-        <span class="brand-mark">JT</span>
-        <span class="brand-name">Juan Tulande</span>
+      <a class="brand" href="#top" aria-label="Home">
+        <span class="brand-dot" aria-hidden="true"></span>
+        <span class="brand-text">JDTG</span>
+        <span class="brand-sub mono">Data · Audit · ML</span>
       </a>
-      <button class="nav-toggle" id="navToggle" aria-label="Toggle menu" aria-expanded="false">
-        <span></span><span></span><span></span>
+
+      <button class="nav-toggle" id="navToggle" type="button" aria-label="Toggle menu" aria-expanded="false">
+        <span></span><span></span>
       </button>
+
       <div class="nav-links" id="navLinks">
-        <a href="#experience" data-i18n="nav_experience">Experience</a>
-        <a href="#projects" data-i18n="nav_projects">Projects</a>
-        <a href="#skills" data-i18n="nav_skills">Skills</a>
-        <a href="#education" data-i18n="nav_education">Education</a>
-        <a href="#contact" data-i18n="nav_contact">Contact</a>
+        <a href="#experience" class="nav-link" data-i18n="nav_experience">Experience</a>
+        <a href="#projects" class="nav-link" data-i18n="nav_projects">Selected Work</a>
+        <a href="#skills" class="nav-link" data-i18n="nav_skills">Capabilities</a>
+        <a href="#education" class="nav-link" data-i18n="nav_education">Background</a>
+        <a href="#contact" class="nav-link" data-i18n="nav_contact">Contact</a>
         <div class="nav-controls">
-          <button class="pill-btn" id="langToggle" type="button" aria-label="Switch language">ES</button>
-          <button class="pill-btn" id="themeToggle" type="button" aria-label="Toggle theme">☀</button>
+          <button class="control-btn mono" id="langToggle" type="button" aria-label="Switch language">ES</button>
+          <button class="control-btn" id="themeToggle" type="button" aria-label="Toggle color theme" title="Toggle theme">
+            <span class="theme-icon" aria-hidden="true">◐</span>
+          </button>
         </div>
       </div>
     </nav>
@@ -42,360 +45,389 @@
   <main>
     <!-- Hero -->
     <section class="hero container">
-      <div class="hero-content reveal">
-        <div class="status-badge">
-          <span class="status-dot"></span>
-          <span data-i18n="hero_badge">Open to Remote Data Analyst &amp; Analytics Engineering Roles</span>
-        </div>
-        <h1>Juan David Tulande Gutiérrez</h1>
-        <p class="hero-role">
-          <span>Data Analyst</span>
-          <span class="sep">·</span>
-          <span class="mono">SQL · Python · Power BI · ETL Automation</span>
-        </p>
-        <p class="hero-summary" data-i18n="hero_summary">
-          Detail-oriented Data Analyst with hands-on experience in financial and operational data extraction, cleansing, auditing, and visualization. Proven track record optimizing large-scale data reconciliation workflows, safeguarding database integrity, and automating reporting pipelines to cut turnaround times in fast-paced remote environments.
-        </p>
-        <div class="hero-cta">
-          <a href="#projects" class="btn btn-primary" data-i18n="hero_cta_projects">View Case Studies</a>
-          <a href="#contact" class="btn btn-secondary" data-i18n="hero_cta_contact">Get in Touch</a>
-          <a href="https://www.linkedin.com/in/juan-david-tulande-gutierrez-509495267" target="_blank" rel="noopener noreferrer" class="btn btn-ghost">
-            LinkedIn ↗
-          </a>
-        </div>
-        <div class="hero-meta">
-          <span>Popayán, Colombia · Remote</span>
-          <span class="meta-sep">•</span>
-          <span data-i18n="hero_langs">Spanish (Native) · English (Proficient) · German (A1)</span>
-        </div>
-      </div>
-
-      <!-- KPI Strip -->
-      <div class="kpi-grid reveal" aria-label="Key impact metrics">
-        <article class="kpi-card">
-          <div class="kpi-value">80,000+</div>
-          <div class="kpi-label" data-i18n="kpi_1">Records audited &amp; reconciled at Claro Insurance</div>
-        </article>
-        <article class="kpi-card">
-          <div class="kpi-value">+40%</div>
-          <div class="kpi-label" data-i18n="kpi_2">Workflow efficiency gain via ETL &amp; SQL automation</div>
-        </article>
-        <article class="kpi-card">
-          <div class="kpi-value">48.7M</div>
-          <div class="kpi-label" data-i18n="kpi_3">NYC Taxi records processed in Big Data pipeline</div>
-        </article>
-        <article class="kpi-card">
-          <div class="kpi-value">1.65×</div>
-          <div class="kpi-label" data-i18n="kpi_4">Top-decile lift in diabetes readmission ML model</div>
-        </article>
-      </div>
-    </section>
-
-    <!-- Experience -->
-    <section id="experience" class="section container">
-      <div class="section-header reveal">
-        <span class="section-kicker mono" data-i18n="exp_kicker">01 · EXPERIENCE</span>
-        <h2 data-i18n="exp_title">Professional Experience</h2>
-      </div>
-
-      <article class="experience-card reveal">
-        <div class="exp-top">
-          <div>
-            <h3>Data Analyst (Commissions)</h3>
-            <p class="exp-company">Claro Insurance <span class="sep">|</span> Remote (USA)</p>
-            <p class="exp-desc" data-i18n="exp_company_desc">U.S.-based insurance brokerage and financial services provider.</p>
-          </div>
-          <div class="exp-date mono">2025 – 2026</div>
-        </div>
-
-        <div class="impact-grid">
-          <div class="impact-item">
-            <h4 data-i18n="exp_i1_title">Large-Scale Data Reconciliation</h4>
-            <p data-i18n="exp_i1_desc">Spearheaded the audit and bulk update of 80,000+ records, boosting workflow efficiency by 40% and ensuring accurate 'Received Date' tracking for commission and payout validation.</p>
-          </div>
-          <div class="impact-item">
-            <h4 data-i18n="exp_i2_title">Process Automation</h4>
-            <p data-i18n="exp_i2_desc">Built automated Python and SQL scripts to streamline recurring database updates, eliminating manual tasks and freeing up significant operational hours for the commissions team.</p>
-          </div>
-          <div class="impact-item">
-            <h4 data-i18n="exp_i3_title">Validation Workflow Optimization</h4>
-            <p data-i18n="exp_i3_desc">Re-engineered legacy data validation processes into standardized, repeatable pipelines, markedly reducing reporting cycle times for auditing and payout teams.</p>
-          </div>
-          <div class="impact-item">
-            <h4 data-i18n="exp_i4_title">SQL Financial Auditing</h4>
-            <p data-i18n="exp_i4_desc">Executed complex SQL queries to analyze multi-tiered insurance commission structures, identifying discrepancies early and safeguarding the accuracy of financial reports.</p>
-          </div>
-        </div>
-      </article>
-    </section>
-
-    <!-- Projects -->
-    <section id="projects" class="section container">
-      <div class="section-header reveal">
-        <span class="section-kicker mono" data-i18n="proj_kicker">02 · SELECTED WORK</span>
-        <div class="section-header-row">
-          <div>
-            <h2 data-i18n="proj_title">Featured Case Studies</h2>
-            <p class="section-subtitle" data-i18n="proj_subtitle">
-              End-to-end applied projects from the Machine Learning &amp; Data Science Diploma (Universidad Nacional de Colombia, 2026).
-            </p>
-          </div>
-          <div class="filter-bar" role="tablist" aria-label="Filter projects">
-            <button class="filter-btn active" data-filter="all" type="button" data-i18n="filter_all">All</button>
-            <button class="filter-btn" data-filter="bigdata" type="button" data-i18n="filter_bigdata">Big Data</button>
-            <button class="filter-btn" data-filter="ml" type="button" data-i18n="filter_ml">Machine Learning</button>
-            <button class="filter-btn" data-filter="analytics" type="button" data-i18n="filter_analytics">Data Analytics</button>
-          </div>
-        </div>
-      </div>
-
-      <div class="projects-grid">
-        <!-- Project 1: Big Data NYC TLC -->
-        <article class="project-card reveal" data-category="bigdata ml">
-          <div class="project-top">
-            <span class="project-tag mono">BIG DATA · PREDICTIVE ML</span>
-            <span class="project-year mono">2026</span>
-          </div>
-          <h3 data-i18n="p1_title">NYC Yellow Taxi Analytics &amp; Forecasting Pipeline</h3>
-          <p class="project-summary" data-i18n="p1_summary">
-            End-to-end Big Data architecture ingesting 48.7M trips (2025) from NYC TLC Parquet files, persisting aggregates in MongoDB Atlas &amp; Astra DB, and benchmarking PySpark, Dask, and DuckDB for demand, fare, and tip modeling.
+      <div class="hero-grid">
+        <div class="hero-main reveal">
+          <p class="eyebrow mono">
+            <span class="live-indicator" aria-hidden="true"></span>
+            <span data-i18n="hero_badge">Available · Remote · Popayán, Colombia</span>
           </p>
-          <div class="project-metrics">
-            <div>
-              <span class="metric-val">48.7M</span>
-              <span class="metric-lbl" data-i18n="p1_m1">Raw trips processed</span>
-            </div>
-            <div>
-              <span class="metric-val">−47.4%</span>
-              <span class="metric-lbl" data-i18n="p1_m2">Demand MAE reduction</span>
-            </div>
-            <div>
-              <span class="metric-val">99.78%</span>
-              <span class="metric-lbl" data-i18n="p1_m3">Clean volume retained</span>
-            </div>
-          </div>
-          <div class="tech-list">
-            <span>PySpark 3.5</span>
-            <span>Dask</span>
-            <span>DuckDB</span>
-            <span>MongoDB Atlas</span>
-            <span>Cassandra</span>
-            <span>Parquet</span>
-          </div>
-          <button class="btn-link open-modal" data-project="nyc" type="button" data-i18n="view_case">
-            Inspect case study →
-          </button>
-        </article>
 
-        <!-- Project 2: Diabetes Readmission ML -->
-        <article class="project-card reveal" data-category="ml">
-          <div class="project-top">
-            <span class="project-tag mono">MACHINE LEARNING · HEALTHCARE</span>
-            <span class="project-year mono">2026</span>
-          </div>
-          <h3 data-i18n="p2_title">Hospital Readmission Risk Prediction (Diabetes)</h3>
-          <p class="project-summary" data-i18n="p2_summary">
-            Leakage-free supervised classification across 101,766 hospitalizations (130 U.S. hospitals). Evaluated 5 ML pipelines with patient-grouped StratifiedGroupKFold cross-validation, probability calibration, and bootstrap CIs.
+          <h1 class="display-title">
+            <span data-i18n="hero_h1_a">Turning messy</span>
+            <em class="serif-accent" data-i18n="hero_h1_em">data</em>
+            <span data-i18n="hero_h1_b">into auditable clarity.</span>
+          </h1>
+
+          <p class="hero-lead" data-i18n="hero_summary">
+            I'm <strong>Juan David Tulande Gutiérrez</strong> — a Data Analyst working across SQL, Python, Power BI, and ETL automation. I reconcile large-scale datasets, eliminate manual reporting bottlenecks, and build reproducible analytics pipelines for remote teams.
           </p>
-          <div class="project-metrics">
-            <div>
-              <span class="metric-val">0.693</span>
-              <span class="metric-lbl" data-i18n="p2_m1">Test ROC-AUC</span>
-            </div>
-            <div>
-              <span class="metric-val">77.6%</span>
-              <span class="metric-lbl" data-i18n="p2_m2">Top-decile hit rate</span>
-            </div>
-            <div>
-              <span class="metric-val">1.65×</span>
-              <span class="metric-lbl" data-i18n="p2_m3">Risk prioritization lift</span>
-            </div>
-          </div>
-          <div class="tech-list">
-            <span>Python</span>
-            <span>Scikit-learn</span>
-            <span>HistGradientBoosting</span>
-            <span>Random Forest</span>
-            <span>Calibration</span>
-          </div>
-          <button class="btn-link open-modal" data-project="diabetes" type="button" data-i18n="view_case">
-            Inspect case study →
-          </button>
-        </article>
 
-        <!-- Project 3: RIPS Health Events Colombia -->
-        <article class="project-card reveal" data-category="analytics">
-          <div class="project-top">
-            <span class="project-tag mono">DATA ANALYTICS · PUBLIC HEALTH</span>
-            <span class="project-year mono">2026</span>
+          <div class="hero-actions">
+            <a href="#projects" class="btn btn-primary">
+              <span data-i18n="hero_cta_projects">Explore case studies</span>
+              <span class="btn-arrow" aria-hidden="true">↓</span>
+            </a>
+            <a href="https://github.com/Juan150409" target="_blank" rel="noopener noreferrer" class="btn btn-outline">
+              GitHub <span class="btn-arrow" aria-hidden="true">↗</span>
+            </a>
+            <a href="https://www.linkedin.com/in/juan-david-tulande-gutierrez-509495267" target="_blank" rel="noopener noreferrer" class="btn btn-text">
+              LinkedIn <span class="btn-arrow" aria-hidden="true">↗</span>
+            </a>
           </div>
-          <h3 data-i18n="p3_title">Colombia Health Events 2025 (RIPS) &amp; Data Quality</h3>
-          <p class="project-summary" data-i18n="p3_summary">
-            Audited 415,154 official RIPS records enriched with WHO CIE-10 catalogs to prioritize chronic non-communicable diseases across Colombia using hypothesis testing, Cramér's V, and choropleth mapping.
-          </p>
-          <div class="project-metrics">
-            <div>
-              <span class="metric-val">415K</span>
-              <span class="metric-lbl" data-i18n="p3_m1">RIPS records audited</span>
-            </div>
-            <div>
-              <span class="metric-val">73.35%</span>
-              <span class="metric-lbl" data-i18n="p3_m2">Chronic conditions</span>
-            </div>
-            <div>
-              <span class="metric-val">V = 0.86</span>
-              <span class="metric-lbl" data-i18n="p3_m3">Cramér's association</span>
-            </div>
-          </div>
-          <div class="tech-list">
-            <span>Python</span>
-            <span>Pandas</span>
-            <span>SciPy</span>
-            <span>Statsmodels</span>
-            <span>GeoPandas</span>
-            <span>Plotly</span>
-          </div>
-          <button class="btn-link open-modal" data-project="rips" type="button" data-i18n="view_case">
-            Inspect case study →
-          </button>
-        </article>
-      </div>
-
-      <p class="projects-note reveal" data-i18n="projects_note">
-        Note: All three diploma projects were developed collaboratively in 3-person teams as part of the Machine Learning &amp; Data Science Diploma at Universidad Nacional de Colombia. My contributions span data engineering, auditing, SQL/Python pipelines, modeling, and technical presentation.
-      </p>
-    </section>
-
-    <!-- Skills -->
-    <section id="skills" class="section container">
-      <div class="section-header reveal">
-        <span class="section-kicker mono" data-i18n="skills_kicker">03 · CAPABILITIES</span>
-        <h2 data-i18n="skills_title">Technical Skills &amp; Stack</h2>
-      </div>
-
-      <div class="skills-grid">
-        <article class="skill-card reveal">
-          <h3 data-i18n="sk1_title">Languages &amp; Querying</h3>
-          <div class="skill-chips">
-            <span>SQL (Advanced &amp; Optimization)</span>
-            <span>Financial Auditing</span>
-            <span>Python</span>
-            <span>Pandas</span>
-            <span>NumPy</span>
-            <span>ETL Pipelines</span>
-            <span>Scripting Automation</span>
-          </div>
-        </article>
-
-        <article class="skill-card reveal">
-          <h3 data-i18n="sk2_title">BI &amp; Visualization</h3>
-          <div class="skill-chips">
-            <span>Power BI</span>
-            <span>Advanced Excel</span>
-            <span>Financial Dashboarding</span>
-            <span>Operational Reporting</span>
-            <span>Plotly</span>
-            <span>GeoPandas</span>
-            <span>Matplotlib / Seaborn</span>
-          </div>
-        </article>
-
-        <article class="skill-card reveal">
-          <h3 data-i18n="sk3_title">Databases, Cloud &amp; Big Data</h3>
-          <div class="skill-chips">
-            <span>BigQuery</span>
-            <span>Database Modeling</span>
-            <span>MongoDB Atlas</span>
-            <span>Astra DB (Cassandra)</span>
-            <span>PySpark 3.5</span>
-            <span>Dask</span>
-            <span>DuckDB</span>
-            <span>Apache Parquet</span>
-          </div>
-        </article>
-
-        <article class="skill-card reveal">
-          <h3 data-i18n="sk4_title">ML, QA &amp; Engineering Practices</h3>
-          <div class="skill-chips">
-            <span>Scikit-learn</span>
-            <span>SciPy / Statsmodels</span>
-            <span>Git / GitHub</span>
-            <span>Data Reconciliation</span>
-            <span>Data Quality Assurance (QA)</span>
-            <span>Cross-Validation &amp; Calibration</span>
-            <span>Automated Cloud Workflows</span>
-          </div>
-        </article>
-      </div>
-    </section>
-
-    <!-- Education & Competencies -->
-    <section id="education" class="section container">
-      <div class="section-header reveal">
-        <span class="section-kicker mono" data-i18n="edu_kicker">04 · EDUCATION</span>
-        <h2 data-i18n="edu_title">Education &amp; Certifications</h2>
-      </div>
-
-      <div class="edu-layout">
-        <div class="edu-list reveal">
-          <article class="edu-item">
-            <span class="edu-year mono">In Progress – 2026</span>
-            <h3 data-i18n="edu1_title">B.Sc. in Artificial Intelligence and Data Science Engineering</h3>
-            <p>Universidad del Cauca · Popayán, Colombia</p>
-          </article>
-          <article class="edu-item">
-            <span class="edu-year mono">2026</span>
-            <h3 data-i18n="edu2_title">Diploma in Machine Learning and Data Science</h3>
-            <p>Universidad Nacional de Colombia · Remote</p>
-          </article>
-          <article class="edu-item">
-            <span class="edu-year mono">2025</span>
-            <h3 data-i18n="edu3_title">Data Analytics Programming</h3>
-            <p>SENA · Popayán, Colombia</p>
-          </article>
         </div>
 
-        <aside class="competencies-card reveal">
-          <h3 data-i18n="comp_title">Core Competencies</h3>
-          <ul>
-            <li data-i18n="comp_1">Analytical thinking &amp; root-cause auditing</li>
-            <li data-i18n="comp_2">Strict data integrity &amp; QA standards</li>
-            <li data-i18n="comp_3">Continuous process improvement</li>
-            <li data-i18n="comp_4">Cross-functional remote communication</li>
-            <li data-i18n="comp_5">Self-driven learning &amp; technical ownership</li>
-          </ul>
-          <div class="divider"></div>
-          <h3 data-i18n="lang_title">Languages</h3>
-          <div class="lang-row">
-            <div><strong data-i18n="lang_es">Spanish</strong> <span data-i18n="lang_es_lvl">Native</span></div>
-            <div><strong data-i18n="lang_en">English</strong> <span data-i18n="lang_en_lvl">Proficient / Professional</span></div>
-            <div><strong data-i18n="lang_de">German</strong> <span data-i18n="lang_de_lvl">Basic (A1)</span></div>
+        <!-- Editorial Data Ledger Card -->
+        <aside class="ledger-card reveal" aria-label="Profile snapshot">
+          <div class="ledger-head mono">
+            <span data-i18n="ledger_title">INDEX / 2026</span>
+            <span>COL · UTC-5</span>
+          </div>
+          <div class="ledger-row">
+            <span class="ledger-num">80k+</span>
+            <span class="ledger-desc" data-i18n="kpi_1">Records audited &amp; reconciled at Claro Insurance</span>
+          </div>
+          <div class="ledger-row">
+            <span class="ledger-num">+40%</span>
+            <span class="ledger-desc" data-i18n="kpi_2">Workflow efficiency gain via ETL &amp; SQL automation</span>
+          </div>
+          <div class="ledger-row">
+            <span class="ledger-num">48.7M</span>
+            <span class="ledger-desc" data-i18n="kpi_3">NYC Taxi records processed in Big Data pipeline</span>
+          </div>
+          <div class="ledger-row">
+            <span class="ledger-num">1.65×</span>
+            <span class="ledger-desc" data-i18n="kpi_4">Top-decile lift in diabetes readmission ML model</span>
+          </div>
+          <div class="ledger-foot mono">
+            <span>SQL · Python · Power BI</span>
+            <span data-i18n="ledger_lang">EN / ES / DE</span>
           </div>
         </aside>
       </div>
     </section>
 
+    <!-- Experience -->
+    <section id="experience" class="section container">
+      <div class="section-head reveal">
+        <span class="section-index mono">01</span>
+        <div>
+          <h2 data-i18n="exp_title">Experience</h2>
+          <p class="section-note" data-i18n="exp_sub">Operational impact grounded in accuracy, automation, and financial rigor.</p>
+        </div>
+      </div>
+
+      <article class="exp-block reveal">
+        <div class="exp-meta">
+          <span class="exp-period mono">2025 — 2026</span>
+          <span class="exp-location mono">Remote · USA</span>
+        </div>
+        <div class="exp-content">
+          <div class="exp-header">
+            <h3>Data Analyst (Commissions)</h3>
+            <p class="exp-org">Claro Insurance</p>
+            <p class="exp-org-desc" data-i18n="exp_company_desc">U.S.-based insurance brokerage and financial services provider.</p>
+          </div>
+
+          <div class="exp-items">
+            <div class="exp-item">
+              <span class="item-idx mono">a.</span>
+              <div>
+                <h4 data-i18n="exp_i1_title">Large-Scale Data Reconciliation</h4>
+                <p data-i18n="exp_i1_desc">Spearheaded the audit and bulk update of 80,000+ records, boosting workflow efficiency by 40% and ensuring accurate 'Received Date' tracking for commission and payout validation.</p>
+              </div>
+            </div>
+            <div class="exp-item">
+              <span class="item-idx mono">b.</span>
+              <div>
+                <h4 data-i18n="exp_i2_title">Process Automation</h4>
+                <p data-i18n="exp_i2_desc">Built automated Python and SQL scripts to streamline recurring database updates, eliminating manual tasks and freeing up significant operational hours for the commissions team.</p>
+              </div>
+            </div>
+            <div class="exp-item">
+              <span class="item-idx mono">c.</span>
+              <div>
+                <h4 data-i18n="exp_i3_title">Validation Workflow Optimization</h4>
+                <p data-i18n="exp_i3_desc">Re-engineered legacy data validation processes into standardized, repeatable pipelines, markedly reducing reporting cycle times for auditing and payout teams.</p>
+              </div>
+            </div>
+            <div class="exp-item">
+              <span class="item-idx mono">d.</span>
+              <div>
+                <h4 data-i18n="exp_i4_title">SQL Financial Auditing</h4>
+                <p data-i18n="exp_i4_desc">Executed complex SQL queries to analyze multi-tiered insurance commission structures, identifying discrepancies early and safeguarding the accuracy of financial reports.</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </article>
+    </section>
+
+    <!-- Selected Work -->
+    <section id="projects" class="section container">
+      <div class="section-head section-head-split reveal">
+        <div class="section-head-left">
+          <span class="section-index mono">02</span>
+          <div>
+            <h2 data-i18n="proj_title">Selected Work</h2>
+            <p class="section-note" data-i18n="proj_subtitle">Applied projects from the ML &amp; Data Science Diploma — Universidad Nacional de Colombia (2026).</p>
+          </div>
+        </div>
+
+        <div class="filter-tabs" role="tablist" aria-label="Filter projects by discipline">
+          <button class="filter-tab active" data-filter="all" type="button" data-i18n="filter_all">All (3)</button>
+          <button class="filter-tab" data-filter="bigdata" type="button" data-i18n="filter_bigdata">Big Data</button>
+          <button class="filter-tab" data-filter="ml" type="button" data-i18n="filter_ml">ML</button>
+          <button class="filter-tab" data-filter="analytics" type="button" data-i18n="filter_analytics">Analytics</button>
+        </div>
+      </div>
+
+      <div class="work-list">
+        <!-- Project 1 -->
+        <article class="work-row reveal" data-category="bigdata ml">
+          <div class="work-num mono">01</div>
+          <div class="work-body">
+            <div class="work-tags mono">
+              <span>BIG DATA</span>
+              <span>NOSQL</span>
+              <span>FORECASTING</span>
+            </div>
+            <h3 data-i18n="p1_title">NYC Yellow Taxi Analytics &amp; Forecasting Pipeline</h3>
+            <p data-i18n="p1_summary">
+              End-to-end Big Data architecture ingesting 48.7M Parquet trips (2025), persisting aggregates in MongoDB Atlas &amp; Astra DB, and benchmarking PySpark, Dask, and DuckDB for demand, fare, and tip modeling.
+            </p>
+            <div class="work-stack mono">
+              <span>PySpark 3.5</span><span>Dask</span><span>DuckDB</span><span>MongoDB</span><span>Cassandra</span>
+            </div>
+          </div>
+          <div class="work-metrics">
+            <div class="work-stat">
+              <strong>48.7M</strong>
+              <span data-i18n="p1_m1">Raw trips</span>
+            </div>
+            <div class="work-stat">
+              <strong>−47.4%</strong>
+              <span data-i18n="p1_m2">Demand MAE</span>
+            </div>
+            <div class="work-actions">
+              <button class="link-action open-modal" data-project="nyc" type="button" data-i18n="view_case">Case study</button>
+              <a class="link-action subtle" href="https://github.com/Juan150409/nyc-tlc-bigdata-2025-" target="_blank" rel="noopener noreferrer">Repo ↗</a>
+            </div>
+          </div>
+        </article>
+
+        <!-- Project 2 -->
+        <article class="work-row reveal" data-category="ml">
+          <div class="work-num mono">02</div>
+          <div class="work-body">
+            <div class="work-tags mono">
+              <span>MACHINE LEARNING</span>
+              <span>HEALTHCARE</span>
+              <span>CALIBRATION</span>
+            </div>
+            <h3 data-i18n="p2_title">Hospital Readmission Risk Prediction (Diabetes)</h3>
+            <p data-i18n="p2_summary">
+              Leakage-free supervised classification across 101,766 hospitalizations (130 U.S. hospitals) using patient-grouped StratifiedGroupKFold cross-validation, probability calibration, and bootstrap CIs.
+            </p>
+            <div class="work-stack mono">
+              <span>Scikit-learn</span><span>HistGradientBoosting</span><span>Random Forest</span><span>Bootstrap CI</span>
+            </div>
+          </div>
+          <div class="work-metrics">
+            <div class="work-stat">
+              <strong>0.693</strong>
+              <span data-i18n="p2_m1">Test ROC-AUC</span>
+            </div>
+            <div class="work-stat">
+              <strong>77.6%</strong>
+              <span data-i18n="p2_m2">Top decile rate</span>
+            </div>
+            <div class="work-actions">
+              <button class="link-action open-modal" data-project="diabetes" type="button" data-i18n="view_case">Case study</button>
+              <a class="link-action subtle" href="https://github.com/Juan150409/diabetes-readmission-ml" target="_blank" rel="noopener noreferrer">Repo ↗</a>
+            </div>
+          </div>
+        </article>
+
+        <!-- Project 3 -->
+        <article class="work-row reveal" data-category="analytics">
+          <div class="work-num mono">03</div>
+          <div class="work-body">
+            <div class="work-tags mono">
+              <span>DATA ANALYTICS</span>
+              <span>DATA QUALITY</span>
+              <span>GEOSPATIAL</span>
+            </div>
+            <h3 data-i18n="p3_title">Colombia Health Events 2025 (RIPS) &amp; Data Quality</h3>
+            <p data-i18n="p3_summary">
+              Audited 415,154 official RIPS records enriched with WHO CIE-10 catalogs to prioritize chronic non-communicable diseases using hypothesis testing, Cramér's V, and choropleth mapping.
+            </p>
+            <div class="work-stack mono">
+              <span>Pandas</span><span>SciPy</span><span>Statsmodels</span><span>GeoPandas</span><span>Plotly</span>
+            </div>
+          </div>
+          <div class="work-metrics">
+            <div class="work-stat">
+              <strong>415K</strong>
+              <span data-i18n="p3_m1">Records audited</span>
+            </div>
+            <div class="work-stat">
+              <strong>73.35%</strong>
+              <span data-i18n="p3_m2">Chronic share</span>
+            </div>
+            <div class="work-actions">
+              <button class="link-action open-modal" data-project="rips" type="button" data-i18n="view_case">Case study</button>
+              <a class="link-action subtle" href="https://github.com/Juan150409/rips-salud-colombia-2025-" target="_blank" rel="noopener noreferrer">Repo ↗</a>
+            </div>
+          </div>
+        </article>
+      </div>
+
+      <p class="footnote mono reveal" data-i18n="projects_note">
+        * All three diploma projects were built in 3-person teams at Universidad Nacional de Colombia. My role spanned data auditing, Python/SQL pipelines, modeling, and technical storytelling.
+      </p>
+    </section>
+
+    <!-- Capabilities -->
+    <section id="skills" class="section container">
+      <div class="section-head reveal">
+        <span class="section-index mono">03</span>
+        <div>
+          <h2 data-i18n="skills_title">Capabilities &amp; Stack</h2>
+          <p class="section-note" data-i18n="skills_sub">Tools I rely on daily to audit, model, and automate data products.</p>
+        </div>
+      </div>
+
+      <div class="cap-grid">
+        <article class="cap-col reveal">
+          <span class="cap-label mono">01 / QUERY &amp; CODE</span>
+          <h3 data-i18n="sk1_title">Languages &amp; ETL</h3>
+          <ul>
+            <li>SQL — Advanced queries &amp; optimization</li>
+            <li>Financial auditing &amp; reconciliation</li>
+            <li>Python — Pandas, NumPy &amp; scripting</li>
+            <li>Automated ETL pipelines</li>
+          </ul>
+        </article>
+
+        <article class="cap-col reveal">
+          <span class="cap-label mono">02 / BI &amp; STORYTELLING</span>
+          <h3 data-i18n="sk2_title">Analytics &amp; Viz</h3>
+          <ul>
+            <li>Power BI dashboards</li>
+            <li>Advanced Excel reporting</li>
+            <li>Plotly &amp; GeoPandas maps</li>
+            <li>Matplotlib &amp; Seaborn</li>
+          </ul>
+        </article>
+
+        <article class="cap-col reveal">
+          <span class="cap-label mono">03 / SCALE &amp; CLOUD</span>
+          <h3 data-i18n="sk3_title">Databases &amp; Big Data</h3>
+          <ul>
+            <li>BigQuery &amp; database modeling</li>
+            <li>MongoDB Atlas &amp; Astra DB</li>
+            <li>PySpark 3.5 &amp; Dask</li>
+            <li>DuckDB &amp; Apache Parquet</li>
+          </ul>
+        </article>
+
+        <article class="cap-col reveal">
+          <span class="cap-label mono">04 / RIGOR &amp; ML</span>
+          <h3 data-i18n="sk4_title">Modeling &amp; QA</h3>
+          <ul>
+            <li>Scikit-learn, SciPy &amp; Statsmodels</li>
+            <li>Leakage-free CV &amp; calibration</li>
+            <li>Data Quality Assurance (QA)</li>
+            <li>Git / GitHub workflows</li>
+          </ul>
+        </article>
+      </div>
+    </section>
+
+    <!-- Education & Languages -->
+    <section id="education" class="section container">
+      <div class="section-head reveal">
+        <span class="section-index mono">04</span>
+        <div>
+          <h2 data-i18n="edu_title">Background</h2>
+        </div>
+      </div>
+
+      <div class="bg-layout">
+        <div class="timeline reveal">
+          <article class="tl-item">
+            <span class="tl-year mono">In Progress — 2026</span>
+            <div>
+              <h3 data-i18n="edu1_title">B.Sc. in Artificial Intelligence &amp; Data Science Engineering</h3>
+              <p>Universidad del Cauca · Popayán, Colombia</p>
+            </div>
+          </article>
+          <article class="tl-item">
+            <span class="tl-year mono">2026</span>
+            <div>
+              <h3 data-i18n="edu2_title">Diploma in Machine Learning &amp; Data Science</h3>
+              <p>Universidad Nacional de Colombia · Remote</p>
+            </div>
+          </article>
+          <article class="tl-item">
+            <span class="tl-year mono">2025</span>
+            <div>
+              <h3 data-i18n="edu3_title">Data Analytics Programming</h3>
+              <p>SENA · Popayán, Colombia</p>
+            </div>
+          </article>
+        </div>
+
+        <aside class="langs-panel reveal">
+          <span class="cap-label mono" data-i18n="lang_label">LANGUAGES</span>
+          <div class="lang-list">
+            <div class="lang-item">
+              <strong data-i18n="lang_es">Spanish</strong>
+              <span class="mono" data-i18n="lang_es_lvl">Native</span>
+            </div>
+            <div class="lang-item">
+              <strong data-i18n="lang_en">English</strong>
+              <span class="mono" data-i18n="lang_en_lvl">Proficient</span>
+            </div>
+            <div class="lang-item">
+              <strong data-i18n="lang_de">German</strong>
+              <span class="mono" data-i18n="lang_de_lvl">Basic · A1</span>
+            </div>
+          </div>
+
+          <span class="cap-label mono" style="margin-top: 2rem;" data-i18n="comp_label">PRINCIPLES</span>
+          <p class="principles-text" data-i18n="comp_text">
+            Analytical thinking, strict data integrity standards, continuous process improvement, clear remote communication, and self-driven technical ownership.
+          </p>
+        </aside>
+      </div>
+    </section>
+
     <!-- Contact -->
-    <section id="contact" class="section container">
-      <div class="contact-card reveal">
-        <span class="section-kicker mono" data-i18n="contact_kicker">05 · CONTACT</span>
-        <h2 data-i18n="contact_title">Let's work with your data.</h2>
-        <p data-i18n="contact_desc">
-          Available for remote Data Analyst, Financial Data Analyst, BI, and ETL Automation roles across the U.S., Latin America, and globally.
+    <section id="contact" class="section container contact-section">
+      <div class="contact-inner reveal">
+        <span class="section-index mono">05</span>
+        <h2 class="contact-title">
+          <span data-i18n="contact_h_a">Have a dataset that needs</span>
+          <em class="serif-accent" data-i18n="contact_h_em">structure</em><span data-i18n="contact_h_b">?</span>
+        </h2>
+        <p class="contact-copy" data-i18n="contact_desc">
+          Open to remote Data Analyst, Financial Data Analyst, BI, and ETL Automation roles across the U.S., Latin America, and globally.
         </p>
+
         <div class="contact-actions">
           <a href="mailto:juantulande04@gmail.com" class="btn btn-primary">juantulande04@gmail.com</a>
-          <button class="btn btn-secondary" id="copyEmail" type="button" data-i18n="copy_email">Copy email</button>
-          <a href="https://www.linkedin.com/in/juan-david-tulande-gutierrez-509495267" target="_blank" rel="noopener noreferrer" class="btn btn-ghost">LinkedIn ↗</a>
-          <a href="tel:+573054260525" class="btn btn-ghost">+57 305 426 0525</a>
+          <button class="btn btn-outline" id="copyEmail" type="button" data-i18n="copy_email">Copy email</button>
+          <a href="https://www.linkedin.com/in/juan-david-tulande-gutierrez-509495267" target="_blank" rel="noopener noreferrer" class="btn btn-text">LinkedIn ↗</a>
+          <a href="tel:+573054260525" class="btn btn-text">+57 305 426 0525</a>
         </div>
       </div>
     </section>
   </main>
 
-  <footer class="site-footer container">
+  <footer class="site-footer container mono">
     <span>© 2026 Juan David Tulande Gutiérrez</span>
-    <span class="mono">Popayán, Colombia · Data Analyst</span>
+    <span>Built clean · Hosted on the edge</span>
   </footer>
 
   <!-- Case Study Modal -->
@@ -407,14 +439,15 @@
       <p class="modal-subtitle" id="modalSubtitle"></p>
 
       <div class="modal-metrics" id="modalMetrics"></div>
-
       <div class="modal-body" id="modalBody"></div>
-
-      <div class="modal-stack" id="modalStack"></div>
+      <div class="modal-footer">
+        <div class="modal-stack mono" id="modalStack"></div>
+        <a id="modalRepoLink" class="btn btn-outline" target="_blank" rel="noopener noreferrer">View on GitHub ↗</a>
+      </div>
     </div>
   </div>
 
-  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+  <div class="toast mono" id="toast" role="status" aria-live="polite"></div>
 
   <script src="app.js"></script>
 </body>

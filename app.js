@@ -1,22 +1,25 @@
 const translations = {
   en: {
     nav_experience: "Experience",
-    nav_projects: "Projects",
-    nav_skills: "Skills",
-    nav_education: "Education",
+    nav_projects: "Selected Work",
+    nav_skills: "Capabilities",
+    nav_education: "Background",
     nav_contact: "Contact",
-    hero_badge: "Open to Remote Data Analyst & Analytics Engineering Roles",
+    hero_badge: "Available · Remote · Popayán, Colombia",
+    hero_h1_a: "Turning messy",
+    hero_h1_em: "data",
+    hero_h1_b: "into auditable clarity.",
     hero_summary:
-      "Detail-oriented Data Analyst with hands-on experience in financial and operational data extraction, cleansing, auditing, and visualization. Proven track record optimizing large-scale data reconciliation workflows, safeguarding database integrity, and automating reporting pipelines to cut turnaround times in fast-paced remote environments.",
-    hero_cta_projects: "View Case Studies",
-    hero_cta_contact: "Get in Touch",
-    hero_langs: "Spanish (Native) · English (Proficient) · German (A1)",
+      "I'm Juan David Tulande Gutiérrez — a Data Analyst working across SQL, Python, Power BI, and ETL automation. I reconcile large-scale datasets, eliminate manual reporting bottlenecks, and build reproducible analytics pipelines for remote teams.",
+    hero_cta_projects: "Explore case studies",
+    ledger_title: "INDEX / 2026",
+    ledger_lang: "EN / ES / DE",
     kpi_1: "Records audited & reconciled at Claro Insurance",
     kpi_2: "Workflow efficiency gain via ETL & SQL automation",
     kpi_3: "NYC Taxi records processed in Big Data pipeline",
     kpi_4: "Top-decile lift in diabetes readmission ML model",
-    exp_kicker: "01 · EXPERIENCE",
-    exp_title: "Professional Experience",
+    exp_title: "Experience",
+    exp_sub: "Operational impact grounded in accuracy, automation, and financial rigor.",
     exp_company_desc: "U.S.-based insurance brokerage and financial services provider.",
     exp_i1_title: "Large-Scale Data Reconciliation",
     exp_i1_desc:
@@ -30,168 +33,158 @@ const translations = {
     exp_i4_title: "SQL Financial Auditing",
     exp_i4_desc:
       "Executed complex SQL queries to analyze multi-tiered insurance commission structures, identifying discrepancies early and safeguarding the accuracy of financial reports.",
-    proj_kicker: "02 · SELECTED WORK",
-    proj_title: "Featured Case Studies",
-    proj_subtitle:
-      "End-to-end applied projects from the Machine Learning & Data Science Diploma (Universidad Nacional de Colombia, 2026).",
-    filter_all: "All",
+    proj_title: "Selected Work",
+    proj_subtitle: "Applied projects from the ML & Data Science Diploma — Universidad Nacional de Colombia (2026).",
+    filter_all: "All (3)",
     filter_bigdata: "Big Data",
-    filter_ml: "Machine Learning",
-    filter_analytics: "Data Analytics",
+    filter_ml: "ML",
+    filter_analytics: "Analytics",
     p1_title: "NYC Yellow Taxi Analytics & Forecasting Pipeline",
     p1_summary:
-      "End-to-end Big Data architecture ingesting 48.7M trips (2025) from NYC TLC Parquet files, persisting aggregates in MongoDB Atlas & Astra DB, and benchmarking PySpark, Dask, and DuckDB for demand, fare, and tip modeling.",
-    p1_m1: "Raw trips processed",
-    p1_m2: "Demand MAE reduction",
-    p1_m3: "Clean volume retained",
+      "End-to-end Big Data architecture ingesting 48.7M Parquet trips (2025), persisting aggregates in MongoDB Atlas & Astra DB, and benchmarking PySpark, Dask, and DuckDB for demand, fare, and tip modeling.",
+    p1_m1: "Raw trips",
+    p1_m2: "Demand MAE",
     p2_title: "Hospital Readmission Risk Prediction (Diabetes)",
     p2_summary:
-      "Leakage-free supervised classification across 101,766 hospitalizations (130 U.S. hospitals). Evaluated 5 ML pipelines with patient-grouped StratifiedGroupKFold cross-validation, probability calibration, and bootstrap CIs.",
+      "Leakage-free supervised classification across 101,766 hospitalizations (130 U.S. hospitals) using patient-grouped StratifiedGroupKFold cross-validation, probability calibration, and bootstrap CIs.",
     p2_m1: "Test ROC-AUC",
-    p2_m2: "Top-decile hit rate",
-    p2_m3: "Risk prioritization lift",
+    p2_m2: "Top decile rate",
     p3_title: "Colombia Health Events 2025 (RIPS) & Data Quality",
     p3_summary:
-      "Audited 415,154 official RIPS records enriched with WHO CIE-10 catalogs to prioritize chronic non-communicable diseases across Colombia using hypothesis testing, Cramér's V, and choropleth mapping.",
-    p3_m1: "RIPS records audited",
-    p3_m2: "Chronic conditions",
-    p3_m3: "Cramér's association",
-    view_case: "Inspect case study →",
+      "Audited 415,154 official RIPS records enriched with WHO CIE-10 catalogs to prioritize chronic non-communicable diseases using hypothesis testing, Cramér's V, and choropleth mapping.",
+    p3_m1: "Records audited",
+    p3_m2: "Chronic share",
+    view_case: "Case study",
     projects_note:
-      "Note: All three diploma projects were developed collaboratively in 3-person teams as part of the Machine Learning & Data Science Diploma at Universidad Nacional de Colombia. My contributions span data engineering, auditing, SQL/Python pipelines, modeling, and technical presentation.",
-    skills_kicker: "03 · CAPABILITIES",
-    skills_title: "Technical Skills & Stack",
-    sk1_title: "Languages & Querying",
-    sk2_title: "BI & Visualization",
-    sk3_title: "Databases, Cloud & Big Data",
-    sk4_title: "ML, QA & Engineering Practices",
-    edu_kicker: "04 · EDUCATION",
-    edu_title: "Education & Certifications",
-    edu1_title: "B.Sc. in Artificial Intelligence and Data Science Engineering",
-    edu2_title: "Diploma in Machine Learning and Data Science",
+      "* All three diploma projects were built in 3-person teams at Universidad Nacional de Colombia. My role spanned data auditing, Python/SQL pipelines, modeling, and technical storytelling.",
+    skills_title: "Capabilities & Stack",
+    skills_sub: "Tools I rely on daily to audit, model, and automate data products.",
+    sk1_title: "Languages & ETL",
+    sk2_title: "Analytics & Viz",
+    sk3_title: "Databases & Big Data",
+    sk4_title: "Modeling & QA",
+    edu_title: "Background",
+    edu1_title: "B.Sc. in Artificial Intelligence & Data Science Engineering",
+    edu2_title: "Diploma in Machine Learning & Data Science",
     edu3_title: "Data Analytics Programming",
-    comp_title: "Core Competencies",
-    comp_1: "Analytical thinking & root-cause auditing",
-    comp_2: "Strict data integrity & QA standards",
-    comp_3: "Continuous process improvement",
-    comp_4: "Cross-functional remote communication",
-    comp_5: "Self-driven learning & technical ownership",
-    lang_title: "Languages",
+    lang_label: "LANGUAGES",
     lang_es: "Spanish",
     lang_es_lvl: "Native",
     lang_en: "English",
-    lang_en_lvl: "Proficient / Professional",
+    lang_en_lvl: "Proficient",
     lang_de: "German",
-    lang_de_lvl: "Basic (A1)",
-    contact_kicker: "05 · CONTACT",
-    contact_title: "Let's work with your data.",
+    lang_de_lvl: "Basic · A1",
+    comp_label: "PRINCIPLES",
+    comp_text:
+      "Analytical thinking, strict data integrity standards, continuous process improvement, clear remote communication, and self-driven technical ownership.",
+    contact_h_a: "Have a dataset that needs",
+    contact_h_em: "structure",
+    contact_h_b: "?",
     contact_desc:
-      "Available for remote Data Analyst, Financial Data Analyst, BI, and ETL Automation roles across the U.S., Latin America, and globally.",
+      "Open to remote Data Analyst, Financial Data Analyst, BI, and ETL Automation roles across the U.S., Latin America, and globally.",
     copy_email: "Copy email",
-    copied_msg: "Email copied to clipboard",
+    copied_msg: "Email copied",
+    modal_repo: "View on GitHub ↗",
   },
   es: {
     nav_experience: "Experiencia",
     nav_projects: "Proyectos",
-    nav_skills: "Habilidades",
+    nav_skills: "Capacidades",
     nav_education: "Formación",
     nav_contact: "Contacto",
-    hero_badge: "Disponible para roles remotos de Data Analyst & Analytics",
+    hero_badge: "Disponible · Remoto · Popayán, Colombia",
+    hero_h1_a: "Convierto",
+    hero_h1_em: "datos",
+    hero_h1_b: "complejos en claridad auditable.",
     hero_summary:
-      "Analista de Datos orientado al detalle con experiencia práctica en extracción, limpieza, auditoría y visualización de datos financieros y operativos. Historial comprobado optimizando conciliaciones a gran escala, garantizando integridad en bases de datos y automatizando pipelines de reportes en entornos remotos.",
+      "Soy Juan David Tulande Gutiérrez, Analista de Datos enfocado en SQL, Python, Power BI y automatización ETL. Concilio grandes volúmenes de registros, elimino cuellos de botella manuales y construyo pipelines reproducibles para equipos remotos.",
     hero_cta_projects: "Ver casos de estudio",
-    hero_cta_contact: "Contáctame",
-    hero_langs: "Español (Nativo) · Inglés (Profesional) · Alemán (A1)",
+    ledger_title: "ÍNDICE / 2026",
+    ledger_lang: "ES / EN / DE",
     kpi_1: "Registros auditados y conciliados en Claro Insurance",
-    kpi_2: "Mejora en eficiencia mediante automatización ETL y SQL",
-    kpi_3: "Viajes NYC Taxi procesados en pipeline de Big Data",
-    kpi_4: "Lift en el decil superior en modelo de readmisión",
-    exp_kicker: "01 · EXPERIENCIA",
-    exp_title: "Experiencia Profesional",
+    kpi_2: "Mejora de eficiencia con automatización ETL y SQL",
+    kpi_3: "Viajes NYC Taxi procesados en pipeline Big Data",
+    kpi_4: "Lift en decil superior en modelo de readmisión",
+    exp_title: "Experiencia",
+    exp_sub: "Impacto operativo basado en exactitud, automatización y rigor financiero.",
     exp_company_desc: "Corredora de seguros y servicios financieros con sede en EE. UU.",
-    exp_i1_title: "Conciliación de Datos a Gran Escala",
+    exp_i1_title: "Conciliación a Gran Escala",
     exp_i1_desc:
-      "Lideré la auditoría y actualización masiva de más de 80.000 registros, aumentando la eficiencia operativa en un 40% y asegurando la trazabilidad de 'Received Date' para validación de comisiones.",
+      "Lideré la auditoría y actualización masiva de más de 80.000 registros, aumentando la eficiencia en un 40% y garantizando trazabilidad exacta de 'Received Date' para validación de comisiones.",
     exp_i2_title: "Automatización de Procesos",
     exp_i2_desc:
-      "Desarrollé scripts automatizados en Python y SQL para actualizaciones recurrentes de base de datos, eliminando tareas manuales y ahorrando horas operativas al equipo de comisiones.",
-    exp_i3_title: "Optimización de Flujos de Validación",
+      "Construí scripts automatizados en Python y SQL para actualizaciones recurrentes de base de datos, eliminando tareas manuales y ahorrando horas operativas al equipo de comisiones.",
+    exp_i3_title: "Optimización de Validación",
     exp_i3_desc:
-      "Rediseñé procesos heredados de validación hacia pipelines estandarizados y repetibles, reduciendo notablemente los tiempos de reporte para auditoría y pagos.",
+      "Rediseñé procesos heredados de validación en pipelines estandarizados y repetibles, reduciendo notablemente los ciclos de reporte para auditoría y pagos.",
     exp_i4_title: "Auditoría Financiera con SQL",
     exp_i4_desc:
-      "Ejecuté consultas SQL complejas sobre estructuras multinivel de comisiones, detectando discrepancias de forma temprana y resguardando la exactitud de los reportes financieros.",
-    proj_kicker: "02 · PROYECTOS DESTACADOS",
-    proj_title: "Casos de Estudio",
-    proj_subtitle:
-      "Proyectos aplicados de extremo a extremo del Diplomado en Machine Learning y Data Science (Universidad Nacional de Colombia, 2026).",
-    filter_all: "Todos",
+      "Ejecuté consultas SQL complejas sobre estructuras multinivel de comisiones, detectando discrepancias tempranamente y resguardando la exactitud de reportes financieros.",
+    proj_title: "Proyectos Seleccionados",
+    proj_subtitle: "Proyectos aplicados del Diplomado en ML y Data Science — Universidad Nacional de Colombia (2026).",
+    filter_all: "Todos (3)",
     filter_bigdata: "Big Data",
-    filter_ml: "Machine Learning",
-    filter_analytics: "Analítica de Datos",
+    filter_ml: "ML",
+    filter_analytics: "Analítica",
     p1_title: "Pipeline Big Data y Pronóstico: Taxis Amarillos NYC",
     p1_summary:
-      "Arquitectura Big Data de extremo a extremo que ingiere 48,7M de viajes (2025) en Parquet desde NYC TLC, almacena agregaciones en MongoDB Atlas y Astra DB, y evalúa PySpark, Dask y DuckDB para modelar demanda, tarifa y propina.",
-    p1_m1: "Viajes crudos procesados",
-    p1_m2: "Reducción de MAE",
-    p1_m3: "Volumen limpio retenido",
+      "Arquitectura Big Data de extremo a extremo que ingiere 48,7M de viajes Parquet (2025), almacena agregados en MongoDB Atlas y Astra DB, y compara PySpark, Dask y DuckDB para demanda, tarifa y propina.",
+    p1_m1: "Viajes crudos",
+    p1_m2: "MAE demanda",
     p2_title: "Predicción de Readmisión Hospitalaria (Diabetes)",
     p2_summary:
-      "Clasificación supervisada sin fuga de datos sobre 101.766 hospitalizaciones (130 hospitales de EE. UU.). Se evaluaron 5 pipelines con validación cruzada StratifiedGroupKFold por paciente, calibración e intervalos bootstrap.",
-    p2_m1: "ROC-AUC en test",
-    p2_m2: "Tasa en decil superior",
-    p2_m3: "Lift de priorización",
+      "Clasificación supervisada sin fuga de datos sobre 101.766 hospitalizaciones (130 hospitales de EE. UU.) con validación cruzada StratifiedGroupKFold por paciente, calibración e intervalos bootstrap.",
+    p2_m1: "ROC-AUC test",
+    p2_m2: "Decil superior",
     p3_title: "Eventos en Salud 2025 (RIPS Colombia) y Calidad",
     p3_summary:
-      "Auditoría de 415.154 registros oficiales RIPS enriquecidos con catálogos CIE-10 de la OMS para priorizar enfermedades crónicas mediante pruebas de hipótesis, V de Cramér y mapas coropléticos.",
-    p3_m1: "Registros RIPS auditados",
-    p3_m2: "Eventos crónicos",
-    p3_m3: "Asociación de Cramér",
-    view_case: "Ver detalle del proyecto →",
+      "Auditoría de 415.154 registros oficiales RIPS enriquecidos con catálogos CIE-10 de la OMS para priorizar enfermedades crónicas con pruebas de hipótesis, V de Cramér y mapas coropléticos.",
+    p3_m1: "Registros auditados",
+    p3_m2: "Crónicos",
+    view_case: "Caso de estudio",
     projects_note:
-      "Nota: Los tres proyectos del diplomado se desarrollaron colaborativamente en equipos de 3 integrantes en la Universidad Nacional de Colombia. Mis aportes incluyen ingeniería y auditoría de datos, pipelines en Python/SQL, modelamiento y presentación técnica.",
-    skills_kicker: "03 · CAPACIDADES",
-    skills_title: "Habilidades Técnicas y Stack",
-    sk1_title: "Lenguajes y Consultas",
-    sk2_title: "BI y Visualización",
-    sk3_title: "Bases de Datos, Nube y Big Data",
-    sk4_title: "ML, QA y Buenas Prácticas",
-    edu_kicker: "04 · FORMACIÓN",
-    edu_title: "Educación y Certificaciones",
+      "* Los tres proyectos del diplomado se desarrollaron en equipos de 3 integrantes en la Universidad Nacional de Colombia. Mis aportes incluyen auditoría de datos, pipelines en Python/SQL, modelamiento y presentación técnica.",
+    skills_title: "Capacidades y Stack",
+    skills_sub: "Herramientas con las que audito, modelo y automatizo productos de datos.",
+    sk1_title: "Lenguajes y ETL",
+    sk2_title: "Analítica y Visualización",
+    sk3_title: "Bases de Datos y Big Data",
+    sk4_title: "Modelamiento y QA",
+    edu_title: "Formación",
     edu1_title: "Ingeniería en Inteligencia Artificial y Ciencia de Datos",
     edu2_title: "Diplomado en Machine Learning y Ciencia de Datos",
     edu3_title: "Programación para Analítica de Datos",
-    comp_title: "Competencias Clave",
-    comp_1: "Pensamiento analítico y auditoría de causa raíz",
-    comp_2: "Estrictos estándares de integridad y calidad de datos (QA)",
-    comp_3: "Mejora continua de procesos",
-    comp_4: "Comunicación remota interfuncional",
-    comp_5: "Aprendizaje autónomo y ownership técnico",
-    lang_title: "Idiomas",
+    lang_label: "IDIOMAS",
     lang_es: "Español",
     lang_es_lvl: "Nativo",
     lang_en: "Inglés",
-    lang_en_lvl: "Profesional / Avanzado",
+    lang_en_lvl: "Avanzado",
     lang_de: "Alemán",
-    lang_de_lvl: "Básico (A1)",
-    contact_kicker: "05 · CONTACTO",
-    contact_title: "Trabajemos con tus datos.",
+    lang_de_lvl: "Básico · A1",
+    comp_label: "PRINCIPIOS",
+    comp_text:
+      "Pensamiento analítico, estrictos estándares de integridad de datos, mejora continua de procesos, comunicación remota clara y ownership técnico.",
+    contact_h_a: "¿Tienes un dataset que necesita",
+    contact_h_em: "estructura",
+    contact_h_b: "?",
     contact_desc:
-      "Disponible para oportunidades remotas como Data Analyst, Financial Data Analyst, BI o Automatización ETL en EE. UU., Latinoamérica y globalmente.",
+      "Disponible para roles remotos como Data Analyst, Financial Data Analyst, BI y Automatización ETL en EE. UU., Latinoamérica y globalmente.",
     copy_email: "Copiar correo",
-    copied_msg: "Correo copiado al portapapeles",
+    copied_msg: "Correo copiado",
+    modal_repo: "Ver en GitHub ↗",
   },
 };
 
 const caseStudies = {
   nyc: {
-    tag: "BIG DATA · PREDICTIVE MODELING · 2026",
+    tag: "BIG DATA · NOSQL · FORECASTING · 2026",
+    repo: "https://github.com/Juan150409/nyc-tlc-bigdata-2025-",
     en: {
       title: "NYC Yellow Taxi Analytics & Forecasting Pipeline",
       subtitle: "Universidad Nacional de Colombia — Module 3 Final Project (NYC TLC 2025)",
       metrics: [
         { val: "48,722,602", lbl: "Raw trips ingested (791.5 MB Parquet)" },
-        { val: "44,015,919", lbl: "Clean trips validated (99.78% ML kept)" },
+        { val: "44,015,919", lbl: "Clean trips validated (99.78% retained)" },
         { val: "−47.4%", lbl: "MAE drop vs historical baseline" },
       ],
       sections: [
@@ -248,10 +241,11 @@ const caseStudies = {
         },
       ],
     },
-    stack: ["Python", "PySpark 3.5", "Dask", "DuckDB", "MongoDB Atlas", "Astra DB (Cassandra)", "Apache Parquet", "Scikit-learn", "Papermill"],
+    stack: ["PySpark 3.5", "Dask", "DuckDB", "MongoDB Atlas", "Astra DB", "Parquet", "Scikit-learn"],
   },
   diabetes: {
     tag: "MACHINE LEARNING · HEALTHCARE · 2026",
+    repo: "https://github.com/Juan150409/diabetes-readmission-ml",
     en: {
       title: "Hospital Readmission Risk Prediction (Diabetes)",
       subtitle: "Universidad Nacional de Colombia — Module 2 Final Project (UCI 130-US Hospitals)",
@@ -314,10 +308,11 @@ const caseStudies = {
         },
       ],
     },
-    stack: ["Python", "Pandas", "Scikit-learn", "HistGradientBoosting", "Random Forest", "Logistic Regression", "LinearSVC", "Calibration", "Bootstrap CI"],
+    stack: ["Python", "Scikit-learn", "HistGradientBoosting", "Random Forest", "Calibration", "Bootstrap CI"],
   },
   rips: {
     tag: "DATA ANALYTICS · PUBLIC HEALTH · 2026",
+    repo: "https://github.com/Juan150409/rips-salud-colombia-2025-",
     en: {
       title: "Colombia Health Events 2025 (RIPS) & Data Quality",
       subtitle: "Universidad Nacional de Colombia — Module 1 Final Project (MinSalud RIPS)",
@@ -380,11 +375,9 @@ const caseStudies = {
         },
       ],
     },
-    stack: ["Python", "Pandas", "NumPy", "SciPy", "Statsmodels", "GeoPandas", "Plotly", "Matplotlib", "Seaborn"],
+    stack: ["Python", "Pandas", "SciPy", "Statsmodels", "GeoPandas", "Plotly"],
   },
 };
-
-let currentLang = "en";
 
 const langToggle = document.getElementById("langToggle");
 const themeToggle = document.getElementById("themeToggle");
@@ -392,10 +385,17 @@ const navToggle = document.getElementById("navToggle");
 const navLinks = document.getElementById("navLinks");
 const modalBackdrop = document.getElementById("modalBackdrop");
 const modalClose = document.getElementById("modalClose");
+const modalRepoLink = document.getElementById("modalRepoLink");
 const toast = document.getElementById("toast");
+const scrollProgress = document.getElementById("scrollProgress");
+
+let currentLang = localStorage.getItem("jdtg_lang") || "en";
+let savedTheme = localStorage.getItem("jdtg_theme") || "dark";
+document.documentElement.setAttribute("data-theme", savedTheme);
 
 function applyLanguage(lang) {
   currentLang = lang;
+  localStorage.setItem("jdtg_lang", lang);
   document.documentElement.lang = lang;
   const dict = translations[lang];
   document.querySelectorAll("[data-i18n]").forEach((el) => {
@@ -403,6 +403,7 @@ function applyLanguage(lang) {
     if (dict[key]) el.textContent = dict[key];
   });
   langToggle.textContent = lang === "en" ? "ES" : "EN";
+  modalRepoLink.textContent = dict.modal_repo;
 }
 
 langToggle.addEventListener("click", () => {
@@ -413,7 +414,7 @@ themeToggle.addEventListener("click", () => {
   const html = document.documentElement;
   const next = html.getAttribute("data-theme") === "dark" ? "light" : "dark";
   html.setAttribute("data-theme", next);
-  themeToggle.textContent = next === "dark" ? "☀" : "☾";
+  localStorage.setItem("jdtg_theme", next);
 });
 
 navToggle.addEventListener("click", () => {
@@ -428,15 +429,27 @@ navLinks.querySelectorAll("a").forEach((link) => {
   });
 });
 
-// Project filter
-document.querySelectorAll(".filter-btn").forEach((btn) => {
+// Reading progress indicator
+window.addEventListener(
+  "scroll",
+  () => {
+    const doc = document.documentElement;
+    const scrolled = doc.scrollTop;
+    const max = doc.scrollHeight - doc.clientHeight;
+    scrollProgress.style.width = max > 0 ? `${(scrolled / max) * 100}%` : "0%";
+  },
+  { passive: true }
+);
+
+// Project filters
+document.querySelectorAll(".filter-tab").forEach((btn) => {
   btn.addEventListener("click", () => {
-    document.querySelectorAll(".filter-btn").forEach((b) => b.classList.remove("active"));
+    document.querySelectorAll(".filter-tab").forEach((b) => b.classList.remove("active"));
     btn.classList.add("active");
     const filter = btn.dataset.filter;
-    document.querySelectorAll(".project-card").forEach((card) => {
-      const cats = (card.dataset.category || "").split(" ");
-      card.classList.toggle("hidden", filter !== "all" && !cats.includes(filter));
+    document.querySelectorAll(".work-row").forEach((row) => {
+      const cats = (row.dataset.category || "").split(" ");
+      row.classList.toggle("hidden", filter !== "all" && !cats.includes(filter));
     });
   });
 });
@@ -451,23 +464,21 @@ function openModal(projectKey) {
   document.getElementById("modalTitle").textContent = data.title;
   document.getElementById("modalSubtitle").textContent = data.subtitle;
 
-  const metricsEl = document.getElementById("modalMetrics");
-  metricsEl.innerHTML = data.metrics
+  document.getElementById("modalMetrics").innerHTML = data.metrics
     .map((m) => `<div class="modal-metric-box"><strong>${m.val}</strong><span>${m.lbl}</span></div>`)
     .join("");
 
-  const bodyEl = document.getElementById("modalBody");
-  bodyEl.innerHTML = data.sections
-    .map((s) => {
-      if (s.bullets) {
-        return `<h4>${s.h}</h4><ul>${s.bullets.map((b) => `<li>${b}</li>`).join("")}</ul>`;
-      }
-      return `<h4>${s.h}</h4><p>${s.p}</p>`;
-    })
+  document.getElementById("modalBody").innerHTML = data.sections
+    .map((s) =>
+      s.bullets
+        ? `<h4>${s.h}</h4><ul>${s.bullets.map((b) => `<li>${b}</li>`).join("")}</ul>`
+        : `<h4>${s.h}</h4><p>${s.p}</p>`
+    )
     .join("");
 
-  const stackEl = document.getElementById("modalStack");
-  stackEl.innerHTML = study.stack.map((t) => `<span>${t}</span>`).join("");
+  document.getElementById("modalStack").innerHTML = study.stack.map((t) => `<span>${t}</span>`).join("");
+  modalRepoLink.href = study.repo;
+  modalRepoLink.textContent = translations[currentLang].modal_repo;
 
   modalBackdrop.hidden = false;
   document.body.style.overflow = "hidden";
@@ -495,13 +506,11 @@ document.getElementById("copyEmail").addEventListener("click", async () => {
   try {
     await navigator.clipboard.writeText("juantulande04@gmail.com");
     toast.textContent = translations[currentLang].copied_msg;
-    toast.classList.add("show");
-    setTimeout(() => toast.classList.remove("show"), 2200);
   } catch {
     toast.textContent = "juantulande04@gmail.com";
-    toast.classList.add("show");
-    setTimeout(() => toast.classList.remove("show"), 2600);
   }
+  toast.classList.add("show");
+  setTimeout(() => toast.classList.remove("show"), 2200);
 });
 
 // Scroll reveal
@@ -514,9 +523,8 @@ const observer = new IntersectionObserver(
       }
     });
   },
-  { threshold: 0.12 }
+  { threshold: 0.1 }
 );
 document.querySelectorAll(".reveal").forEach((el) => observer.observe(el));
 
-// Initialize
-applyLanguage("en");
+applyLanguage(currentLang);
